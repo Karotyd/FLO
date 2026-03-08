@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.env
+logs/
+data/sessions/
+models/*.gguf
+models/**/*.gguf
