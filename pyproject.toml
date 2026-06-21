@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flo-core"
+version = "0.3.0"
+description = "Backend commun FLO"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "llama-cpp-python==0.3.16",
+    "psutil",
+    "python-multipart",
+    "aiosqlite",
+    "numpy",
+    "jinja2",
+    "diskcache",
+]
+
+[project.scripts]
+flo = "server.main:main"
+
+[tool.setuptools.packages.find]
+include = ["server*"]
+
+[tool.setuptools.package-data]
+server = ["ui/**/*", "*.json"]

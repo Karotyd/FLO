@@ -8,3 +8,4 @@ logs/
 data/sessions/
 models/*.gguf
 models/**/*.gguf
+*.egg-info/
